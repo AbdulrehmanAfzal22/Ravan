@@ -1,0 +1,39 @@
+.hood-instagram-controls{display:flex;align-items:center;gap:10px;flex:none}
+.hood-instagram-controls button{
+  display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff2b;
+  border-radius:50%;background:#262124;color:#f5eeee;cursor:pointer;
+}
+.hood-instagram-controls button:hover:not(:disabled){background:#a41226}
+.hood-instagram-controls button:disabled{opacity:.3;cursor:default}
+.hood-instagram-embeds__grid{
+  display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px)/3);
+  gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#61373d transparent;
+  padding-bottom:10px;
+}
+.hood-instagram-embeds__grid article{
+  min-width:0;scroll-snap-align:start;border:1px solid #ffffff24;border-radius:12px;
+  overflow:hidden;background:#242023;
+}
+.hols-instagram-media{position:relative;aspect-ratio:4/5;background:#24151a}
+.hols-instagram-cover,.hols-instagram-media iframe{display:block;width:100%;height:100%;border:0}
+.hols-instagram-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+.hols-instagram-cover-label{
+  position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;
+  padding:7px 11px;background:#211419df;color:#fff;border-radius:40px;font-size:12px;
+}
+.hood-instagram-embeds__grid footer{
+  display:flex;min-height:54px;align-items:center;justify-content:space-between;gap:6px;padding:4px 14px;
+}
+.hood-instagram-embeds__grid footer :is(a,button){
+  display:inline-flex;align-items:center;gap:6px;min-height:40px;
+  padding:0;border:0;background:none;color:#eee8e8;font-size:11px;text-decoration:none;cursor:pointer;
+}
+.hood-instagram-embeds :is(a,button):focus-visible,.hood-instagram-embeds__grid:focus-visible{
+  outline:2px solid #ff5360;outline-offset:-2px;
+}
+@media(max-width:900px){.hood-instagram-embeds__grid{grid-auto-columns:calc((100% - 20px)/2)}}
+@media(max-width:600px){
+  .hood-instagram-embeds__grid{grid-auto-columns:84%;gap:12px}
+  .hood-instagram-controls{gap:6px}
+  .hood-instagram-controls button{width:36px;height:36px}
+}

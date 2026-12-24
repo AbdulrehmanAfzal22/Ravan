@@ -1,0 +1,11 @@
+.checkout-form{display:grid;gap:16px;width:min(100%,460px);margin:0 auto 32px;padding:28px;text-align:left;background:#fffdf7;color:#303b2b;border:1px solid #d7dda9;border-radius:20px}
+.checkout-form label{display:grid;gap:6px;font-weight:600;font-size:.9rem}
+.checkout-form input{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid #c9cdb0;border-radius:10px;background:#fff;color:#303b2b;font:inherit}
+.checkout-form input:focus-visible{outline:2px solid #5c6448;outline-offset:2px}
+.checkout-form .button{justify-content:center}
+.checkout-form [role=alert]{color:#9b2c2c;margin:0}
+.page.hood-info:has(.checkout-form){text-align:center;padding-top:40px}
+.page.hood-info:has(.checkout-form) :is(h1,.lead){margin-inline:auto;text-align:center}
+.checkout-form{gap:12px;text-align:left}
+.checkout-form label{margin:0;padding:0}
+.checkout-form input{margin:0}

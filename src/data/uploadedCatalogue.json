@@ -1,0 +1,2528 @@
+{
+  "products": [
+    {
+      "id": "hols-navy-abaya-with-embroidered-cuffs",
+      "name": "Navy Abaya with Embroidered Cuffs",
+      "description": "A navy abaya with light piping and embroidered cuffs.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1890000,
+      "created_at": "2026-11-30T00:00:00+00:00",
+      "featured": true,
+      "product_images": [
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-front",
+          "path": "/assets/catalog/hols-navy-abaya-with-embroidered-cuffs/front.webp",
+          "alt": "A navy abaya with light piping and embroidered cuffs.",
+          "position": 0,
+          "color": "Navy"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-52-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-54-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-56-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-58-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-60-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-floral-panel-abaya",
+      "name": "Black Floral Panel Abaya",
+      "description": "A black abaya with floral detailing on the chest, cuffs and lower panels.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1590000,
+      "created_at": "2026-11-29T23:00:00+00:00",
+      "featured": true,
+      "product_images": [
+        {
+          "id": "hols-black-floral-panel-abaya-front",
+          "path": "/assets/catalog/hols-black-floral-panel-abaya/front.webp",
+          "alt": "A black abaya with floral detailing on the chest, cuffs and lower panels.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-floral-panel-abaya-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-copper-abaya-with-trimmed-cuffs",
+      "name": "Copper Abaya with Trimmed Cuffs",
+      "description": "A copper-toned abaya with decorative cuff trim.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1810000,
+      "created_at": "2026-11-29T22:00:00+00:00",
+      "featured": true,
+      "product_images": [
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-front",
+          "path": "/assets/catalog/hols-copper-abaya-with-trimmed-cuffs/front.webp",
+          "alt": "A copper-toned abaya with decorative cuff trim.",
+          "position": 0,
+          "color": "Copper"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-52-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-54-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-56-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-58-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-60-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-dusty-pink-floral-abaya",
+      "name": "Dusty Pink Floral Abaya",
+      "description": "A dusty pink abaya with floral accents along the hem.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 3560000,
+      "created_at": "2026-11-29T21:00:00+00:00",
+      "featured": true,
+      "product_images": [
+        {
+          "id": "hols-dusty-pink-floral-abaya-front",
+          "path": "/assets/catalog/hols-dusty-pink-floral-abaya/front.webp",
+          "alt": "A dusty pink abaya with floral accents along the hem.",
+          "position": 0,
+          "color": "Dusty Pink"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-dusty-pink-floral-abaya-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-52-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-54-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-56-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-58-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-60-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-classic-black-abaya",
+      "name": "Classic Black Abaya",
+      "description": "A black abaya with a V neckline and wide sleeves.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2550000,
+      "created_at": "2026-11-29T20:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-classic-black-abaya-front",
+          "path": "/assets/catalog/hols-classic-black-abaya/front.webp",
+          "alt": "A black abaya with a V neckline and wide sleeves.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-classic-black-abaya-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ],
+      "best_seller": true
+    },
+    {
+      "id": "hols-black-vine-detail-abaya",
+      "name": "Black Vine Detail Abaya",
+      "description": "A black abaya with contrasting vine details on the sleeves and skirt.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 3550000,
+      "created_at": "2026-11-29T19:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-vine-detail-abaya-front",
+          "path": "/assets/catalog/hols-black-vine-detail-abaya/front.webp",
+          "alt": "A black abaya with contrasting vine details on the sleeves and skirt.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-vine-detail-abaya-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-abaya-with-silver-cuffs",
+      "name": "Black Abaya with Silver Cuffs",
+      "description": "A black abaya with silver-toned detailing around the cuffs.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 3310000,
+      "created_at": "2026-11-29T18:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-front",
+          "path": "/assets/catalog/hols-black-abaya-with-silver-cuffs/front.webp",
+          "alt": "A black abaya with silver-toned detailing around the cuffs.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-mauve-abaya-with-scalloped-cuffs",
+      "name": "Mauve Abaya with Scalloped Cuffs",
+      "description": "A muted mauve abaya with scalloped floral detailing at the cuffs.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 940000,
+      "created_at": "2026-11-29T17:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-front",
+          "path": "/assets/catalog/hols-mauve-abaya-with-scalloped-cuffs/front.webp",
+          "alt": "A muted mauve abaya with scalloped floral detailing at the cuffs.",
+          "position": 0,
+          "color": "Mauve"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-52-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-54-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-56-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-58-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-60-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-mocha-abaya-with-banded-cuffs",
+      "name": "Mocha Abaya with Banded Cuffs",
+      "description": "A mocha abaya with decorative bands around the cuffs.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1640000,
+      "created_at": "2026-11-29T16:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-front",
+          "path": "/assets/catalog/hols-mocha-abaya-with-banded-cuffs/front.webp",
+          "alt": "A mocha abaya with decorative bands around the cuffs.",
+          "position": 0,
+          "color": "Mocha"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-52-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-54-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-56-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-58-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-60-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-teal-abaya-with-tonal-detail",
+      "name": "Teal Abaya with Tonal Detail",
+      "description": "A teal abaya with subtle tonal detailing near the hem.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1190000,
+      "created_at": "2026-11-29T15:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-front",
+          "path": "/assets/catalog/hols-teal-abaya-with-tonal-detail/front.webp",
+          "alt": "A teal abaya with subtle tonal detailing near the hem.",
+          "position": 0,
+          "color": "Teal"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-52-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-54-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-56-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-58-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-60-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-burgundy-floral-abaya",
+      "name": "Burgundy Floral Abaya",
+      "description": "A burgundy abaya with floral clusters across the front.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1820000,
+      "created_at": "2026-11-29T14:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-burgundy-floral-abaya-front",
+          "path": "/assets/catalog/hols-burgundy-floral-abaya/front.webp",
+          "alt": "A burgundy abaya with floral clusters across the front.",
+          "position": 0,
+          "color": "Burgundy"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-burgundy-floral-abaya-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-52-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-54-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-56-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-58-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-60-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "60",
+          "active": true
+        }
+      ],
+      "best_seller": true
+    },
+    {
+      "id": "hols-rose-abaya-with-scalloped-cuffs",
+      "name": "Rose Abaya with Scalloped Cuffs",
+      "description": "A rose-coloured abaya with scalloped trim at the cuffs.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2300000,
+      "created_at": "2026-11-29T13:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-front",
+          "path": "/assets/catalog/hols-rose-abaya-with-scalloped-cuffs/front.webp",
+          "alt": "A rose-coloured abaya with scalloped trim at the cuffs.",
+          "position": 0,
+          "color": "Rose"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-52-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-54-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-56-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-58-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-60-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-powder-blue-abaya",
+      "name": "Powder Blue Abaya",
+      "description": "A powder blue abaya with a narrow decorative front border.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2350000,
+      "created_at": "2026-11-29T12:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-powder-blue-abaya-front",
+          "path": "/assets/catalog/hols-powder-blue-abaya/front.webp",
+          "alt": "A powder blue abaya with a narrow decorative front border.",
+          "position": 0,
+          "color": "Powder Blue"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-powder-blue-abaya-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-52-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-54-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-56-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-58-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-60-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-mint-layered-abaya",
+      "name": "Mint Layered Abaya",
+      "description": "A pale mint abaya with a layered front and decorative lower edge.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1480000,
+      "created_at": "2026-11-29T11:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-mint-layered-abaya-front",
+          "path": "/assets/catalog/hols-mint-layered-abaya/front.webp",
+          "alt": "A pale mint abaya with a layered front and decorative lower edge.",
+          "position": 0,
+          "color": "Mint"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-mint-layered-abaya-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-52-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-54-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-56-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-58-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-60-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-blue-abaya-with-floral-cuffs",
+      "name": "Blue Abaya with Floral Cuffs",
+      "description": "A powder blue abaya with contrasting floral cuff accents.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1220000,
+      "created_at": "2026-11-29T10:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-front",
+          "path": "/assets/catalog/hols-blue-abaya-with-floral-cuffs/front.webp",
+          "alt": "A powder blue abaya with contrasting floral cuff accents.",
+          "position": 0,
+          "color": "Powder Blue"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-52-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-54-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-56-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-58-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-60-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-sage-abaya-with-tonal-stitching",
+      "name": "Sage Abaya with Tonal Stitching",
+      "description": "A light sage abaya with vertical tonal stitching down the front.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1650000,
+      "created_at": "2026-11-29T09:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-front",
+          "path": "/assets/catalog/hols-sage-abaya-with-tonal-stitching/front.webp",
+          "alt": "A light sage abaya with vertical tonal stitching down the front.",
+          "position": 0,
+          "color": "Sage"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-52-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-54-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-56-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-58-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-60-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-royal-blue-abaya",
+      "name": "Royal Blue Abaya",
+      "description": "A royal blue abaya with a flowing silhouette.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1240000,
+      "created_at": "2026-11-29T08:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-royal-blue-abaya-front",
+          "path": "/assets/catalog/hols-royal-blue-abaya/front.webp",
+          "alt": "A royal blue abaya with a flowing silhouette.",
+          "position": 0,
+          "color": "Royal Blue"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-royal-blue-abaya-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-52-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-54-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-56-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-58-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-60-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "60",
+          "active": true
+        }
+      ],
+      "best_seller": true
+    },
+    {
+      "id": "hols-fuchsia-embroidered-abaya",
+      "name": "Fuchsia Embroidered Abaya",
+      "description": "A fuchsia abaya with embroidered panels and decorative cuffs.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2260000,
+      "created_at": "2026-11-29T07:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-fuchsia-embroidered-abaya-front",
+          "path": "/assets/catalog/hols-fuchsia-embroidered-abaya/front.webp",
+          "alt": "A fuchsia abaya with embroidered panels and decorative cuffs.",
+          "position": 0,
+          "color": "Fuchsia"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-fuchsia-embroidered-abaya-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-52-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-54-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-56-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-58-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-60-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-scattered-floral-abaya",
+      "name": "Black Scattered Floral Abaya",
+      "description": "A black abaya with scattered light floral details.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1890000,
+      "created_at": "2026-11-29T06:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-scattered-floral-abaya-front",
+          "path": "/assets/catalog/hols-black-scattered-floral-abaya/front.webp",
+          "alt": "A black abaya with scattered light floral details.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-scattered-floral-abaya-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-sage-pleated-abaya",
+      "name": "Sage Pleated Abaya",
+      "description": "A sage abaya with long folds and a subtle front closure.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1590000,
+      "created_at": "2026-11-29T05:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-sage-pleated-abaya-front",
+          "path": "/assets/catalog/hols-sage-pleated-abaya/front.webp",
+          "alt": "A sage abaya with long folds and a subtle front closure.",
+          "position": 0,
+          "color": "Sage"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-sage-pleated-abaya-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-52-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-54-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-56-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-58-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-60-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-hem-embroidery-abaya",
+      "name": "Black Hem Embroidery Abaya",
+      "description": "A black abaya with floral embroidery concentrated near the hem.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1810000,
+      "created_at": "2026-11-29T04:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-hem-embroidery-abaya-front",
+          "path": "/assets/catalog/hols-black-hem-embroidery-abaya/front.webp",
+          "alt": "A black abaya with floral embroidery concentrated near the hem.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-hem-embroidery-abaya-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-aqua-tiered-abaya",
+      "name": "Aqua Tiered Abaya",
+      "description": "An aqua abaya with a tiered lower panel.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 3560000,
+      "created_at": "2026-11-29T03:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-aqua-tiered-abaya-front",
+          "path": "/assets/catalog/hols-aqua-tiered-abaya/front.webp",
+          "alt": "An aqua abaya with a tiered lower panel.",
+          "position": 0,
+          "color": "Aqua"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-aqua-tiered-abaya-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-52-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-54-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-56-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-58-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-60-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-dove-blue-abaya",
+      "name": "Dove Blue Abaya",
+      "description": "A dove blue abaya with a clean, flowing front.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2550000,
+      "created_at": "2026-11-29T02:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-dove-blue-abaya-front",
+          "path": "/assets/catalog/hols-dove-blue-abaya/front.webp",
+          "alt": "A dove blue abaya with a clean, flowing front.",
+          "position": 0,
+          "color": "Dove Blue"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-dove-blue-abaya-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-52-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-54-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-56-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-58-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-60-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-olive-abaya-with-tonal-embroidery",
+      "name": "Olive Abaya with Tonal Embroidery",
+      "description": "A light olive abaya with tonal decoration along the front and sleeves.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 3550000,
+      "created_at": "2026-11-29T01:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-front",
+          "path": "/assets/catalog/hols-olive-abaya-with-tonal-embroidery/front.webp",
+          "alt": "A light olive abaya with tonal decoration along the front and sleeves.",
+          "position": 0,
+          "color": "Olive"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-52-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-54-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-56-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-58-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-60-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-blush-abaya-with-floral-panels",
+      "name": "Blush Abaya with Floral Panels",
+      "description": "A blush pink abaya with pale floral front panels.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 3310000,
+      "created_at": "2026-11-29T00:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-blush-abaya-with-floral-panels-front",
+          "path": "/assets/catalog/hols-blush-abaya-with-floral-panels/front.webp",
+          "alt": "A blush pink abaya with pale floral front panels.",
+          "position": 0,
+          "color": "Blush"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-blush-abaya-with-floral-panels-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-52-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-54-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-56-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-58-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-60-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "60",
+          "active": true
+        }
+      ],
+      "best_seller": true
+    },
+    {
+      "id": "hols-plum-abaya-with-side-detail",
+      "name": "Plum Abaya with Side Detail",
+      "description": "A plum abaya with lighter detailing on one side and at the cuffs.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 940000,
+      "created_at": "2026-11-28T23:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-plum-abaya-with-side-detail-front",
+          "path": "/assets/catalog/hols-plum-abaya-with-side-detail/front.webp",
+          "alt": "A plum abaya with lighter detailing on one side and at the cuffs.",
+          "position": 0,
+          "color": "Plum"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-plum-abaya-with-side-detail-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-52-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-54-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-56-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-58-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-60-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-lavender-abaya",
+      "name": "Lavender Abaya",
+      "description": "A lavender abaya with a smooth, flowing silhouette.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1640000,
+      "created_at": "2026-11-28T22:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-lavender-abaya-front",
+          "path": "/assets/catalog/hols-lavender-abaya/front.webp",
+          "alt": "A lavender abaya with a smooth, flowing silhouette.",
+          "position": 0,
+          "color": "Lavender"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-lavender-abaya-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-52-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-54-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-56-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-58-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-60-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-rust-abaya-with-ornate-cuffs",
+      "name": "Rust Abaya with Ornate Cuffs",
+      "description": "A rust abaya with ornate cuff detailing.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1190000,
+      "created_at": "2026-11-28T21:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-front",
+          "path": "/assets/catalog/hols-rust-abaya-with-ornate-cuffs/front.webp",
+          "alt": "A rust abaya with ornate cuff detailing.",
+          "position": 0,
+          "color": "Rust"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-52-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-54-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-56-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-58-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-60-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-taupe-abaya-with-tonal-panels",
+      "name": "Taupe Abaya with Tonal Panels",
+      "description": "A taupe abaya with tonal decorative panels on the sides and sleeves.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1820000,
+      "created_at": "2026-11-28T20:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-front",
+          "path": "/assets/catalog/hols-taupe-abaya-with-tonal-panels/front.webp",
+          "alt": "A taupe abaya with tonal decorative panels on the sides and sleeves.",
+          "position": 0,
+          "color": "Taupe"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-52-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-54-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-56-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-58-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-60-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-deep-plum-abaya-with-contrast-trim",
+      "name": "Deep Plum Abaya with Contrast Trim",
+      "description": "A deep plum abaya with pale trim at one shoulder and the cuffs.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2300000,
+      "created_at": "2026-11-28T19:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-front",
+          "path": "/assets/catalog/hols-deep-plum-abaya-with-contrast-trim/front.webp",
+          "alt": "A deep plum abaya with pale trim at one shoulder and the cuffs.",
+          "position": 0,
+          "color": "Plum"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-52-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-54-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-56-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-58-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-60-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-lilac-abaya-with-tonal-detail",
+      "name": "Lilac Abaya with Tonal Detail",
+      "description": "A lilac abaya with tonal vertical accents and small floral details.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2350000,
+      "created_at": "2026-11-28T18:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-front",
+          "path": "/assets/catalog/hols-lilac-abaya-with-tonal-detail/front.webp",
+          "alt": "A lilac abaya with tonal vertical accents and small floral details.",
+          "position": 0,
+          "color": "Lilac"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-52-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-54-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-56-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-58-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-60-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-abaya-with-flared-cuffs",
+      "name": "Black Abaya with Flared Cuffs",
+      "description": "A black abaya with flared cuffs and a clean front.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1480000,
+      "created_at": "2026-11-28T17:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-front",
+          "path": "/assets/catalog/hols-black-abaya-with-flared-cuffs/front.webp",
+          "alt": "A black abaya with flared cuffs and a clean front.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-abaya-with-silver-trim",
+      "name": "Black Abaya with Silver Trim",
+      "description": "A black abaya with silver-toned linear trim on the sleeves.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1220000,
+      "created_at": "2026-11-28T16:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-abaya-with-silver-trim-front",
+          "path": "/assets/catalog/hols-black-abaya-with-silver-trim/front.webp",
+          "alt": "A black abaya with silver-toned linear trim on the sleeves.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-abaya-with-silver-trim-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-and-blush-panel-abaya",
+      "name": "Black and Blush Panel Abaya",
+      "description": "A black abaya with a blush front panel and horizontal fastenings.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1650000,
+      "created_at": "2026-11-28T15:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-and-blush-panel-abaya-front",
+          "path": "/assets/catalog/hols-black-and-blush-panel-abaya/front.webp",
+          "alt": "A black abaya with a blush front panel and horizontal fastenings.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-and-blush-panel-abaya-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-abaya-with-fine-piping",
+      "name": "Black Abaya with Fine Piping",
+      "description": "A black abaya with fine contrast piping on the front and cuffs.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 1240000,
+      "created_at": "2026-11-28T14:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-abaya-with-fine-piping-front",
+          "path": "/assets/catalog/hols-black-abaya-with-fine-piping/front.webp",
+          "alt": "A black abaya with fine contrast piping on the front and cuffs.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-abaya-with-fine-piping-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "hols-black-abaya-with-mauve-cuffs",
+      "name": "Black Abaya with Mauve Cuffs",
+      "description": "A black abaya with mauve cuff accents and a narrow contrast border.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": 2260000,
+      "created_at": "2026-11-28T13:00:00+00:00",
+      "featured": false,
+      "product_images": [
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-front",
+          "path": "/assets/catalog/hols-black-abaya-with-mauve-cuffs/front.webp",
+          "alt": "A black abaya with mauve cuff accents and a narrow contrast border.",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
+          "active": true
+        }
+      ]
+    }
+  ]
+}

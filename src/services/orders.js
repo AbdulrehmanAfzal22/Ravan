@@ -1,0 +1,34 @@
+import { supabase } from "../lib/supabase";
+
+const orderSelect = "*,order_items(*),order_status_history(*)";
+
+export async function getCustomerOrders(userId) {
+  const { data, error } = await supabase
+    .from("orders")
+    .select(orderSelect).eq('storefront','hood')
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false });
+
+  if (error) throw error;
+  return data || [];
+}
+
+export async function getOrderById(orderId, userId) {
+  const { data, error } = await supabase
+    .from("orders")
+    .select(orderSelect).eq('storefront','hood')
+    .eq("id", orderId)
+    .eq("user_id", userId)
+    .single();
+
+  if (error) throw error;
+  return data;
+}
+
+export async function trackGuestOrder(trackingId) {
+  const {data,error}=await supabase
+    .rpc('hood_track_guest_order',{p_tracking_id:trackingId})
+    .maybeSingle();
+  if(error)throw error;
+  return data;
+}

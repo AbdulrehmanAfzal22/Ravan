@@ -1,0 +1,8 @@
+.ravan-editorial-hero__photograph .hero-slide{position:absolute;inset:0;display:block;opacity:0;transition:opacity 1s ease}
+.ravan-editorial-hero__photograph .hero-slide.is-active{opacity:1}
+.hero-dots{position:absolute;bottom:8px;left:50%;translate:-50% 0;display:flex;z-index:2}
+.hero-dots button{width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer}
+.hero-dots button::before{content:"";display:block;width:9px;height:9px;margin:auto;border-radius:50%;background:#faf5eb;box-shadow:0 0 0 1px #303b2b}
+.hero-dots button[aria-current=true]::before{background:#303b2b}
+@media(max-width:760px){.ravan-editorial-hero .ravan-editorial-hero__photograph{position:relative}}
+@media(prefers-reduced-motion:reduce){.ravan-editorial-hero__photograph .hero-slide{transition:none}}

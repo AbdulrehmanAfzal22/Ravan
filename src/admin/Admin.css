@@ -1,0 +1,172 @@
+.adm,.adm-login{--ink:#303b2b;--paper:#f7f3e9;--card:#fffdf7;--line:#d7dda9;background:var(--paper);color:var(--ink);min-height:100vh}
+.adm button,.adm-login button{background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:8px;padding:9px 14px;cursor:pointer;margin:4px}
+.adm button.ghost,.adm-login button.ghost{background:none;color:var(--ink)}
+.adm input,.adm select,.adm textarea,.adm-login input{display:block;width:100%;max-width:520px;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);margin:4px 0 12px}
+.adm-login{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+.adm-login label{width:min(100%,320px)}
+.adm,.adm-login{font-family:inherit;line-height:1.5}
+.adm h1,.adm-login h1{font-family:Georgia,serif;font-weight:400;font-size:2rem;margin:0 0 12px}
+.adm-login form{width:min(100%,380px);box-sizing:border-box;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;text-align:center;box-shadow:0 20px 50px #303b2b1a}
+.adm-login form img{width:170px;margin:0 auto 12px}
+.adm-login label{width:100%;text-align:left}.adm-login input{box-sizing:border-box}
+.admin-shell,.ravan-auth-page,.ravan-account-page{--paper:#f7f3e9;--surface:#fffdf7;--ink:#2d3527;--muted:#66705a;--line:#c9cdae;--brand:#4b5636;--canvas:#d7dda9;--display:Italiana,Georgia,serif;--body:"DM Sans",system-ui,sans-serif;font-family:var(--body)}
+.commerce-form{display:grid;gap:1rem}
+.commerce-form label{display:grid;gap:.35rem;font-weight:600}
+.commerce-form input,.commerce-form textarea,.commerce-form select{width:100%;padding:.75rem 1rem;background:var(--paper);border:1px solid var(--line);border-radius:9px;color:var(--ink);font:inherit}
+.commerce-form textarea{min-height:100px}
+.admin-shell{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh;background:var(--paper);font-family:system-ui,sans-serif}
+.admin-side{padding:1.75rem 1rem;background:#2a2e1e;color:#ffffff;display:flex;flex-direction:column;gap:1.3rem}
+.admin-brand{font:700 1.55rem Georgia,serif;text-decoration:none;padding:.5rem}
+.admin-brand em{color:#dce5c2}
+.admin-brand small{display:block;font:400 .8rem system-ui;margin-top:.5rem;color:#dadecf}
+.admin-side nav{display:grid;gap:.3rem}
+.admin-side button,.admin-side>a:not(.admin-brand){text-align:left;border:none;background:transparent;color:inherit;padding:.75rem;border-radius:8px;text-decoration:none}
+.admin-side button[aria-current=page],.admin-side button:hover{background:#5c6640}
+.admin-content{padding:clamp(1rem,3vw,2.5rem);min-width:0}
+.admin-top{display:flex;justify-content:space-between;gap:1rem;align-items:center;margin-bottom:1.5rem;flex-wrap:wrap}
+.admin-top h1{font:700 2rem system-ui;margin:0;color:var(--ink)}
+.admin-top small,.admin-top span{color:var(--muted)}
+.admin-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:1.5rem}
+.admin-kpis>div,.admin-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.25rem;min-width:0}
+.admin-kpis strong{display:block;font-size:2.2rem;color:var(--brand)}
+.admin-box{margin-block:1rem}
+.admin-box h2{font:700 1.35rem system-ui;margin:0 0 1rem}
+.admin-toolbar{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+.admin-toolbar input,.admin-box select,.admin-box input[type=number]{padding:.7rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.admin-scroll{overflow-x:auto}
+.admin-box table{width:100%;border-collapse:collapse;text-align:left;min-width:550px}
+.admin-box td,.admin-box th{padding:.75rem;border-bottom:1px solid var(--line);vertical-align:middle}
+.admin-box td button,.admin-line button,.admin-order button,.admin-photos button{border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);padding:.35rem .6rem;margin:2px}
+.admin-product{display:flex;align-items:center;gap:.7rem}
+.admin-product img{width:52px;height:52px;object-fit:contain;background:#ffffff;border-radius:8px}
+.admin-line{display:flex;align-items:center;gap:1rem;justify-content:space-between;border-bottom:1px solid var(--line);padding:.75rem 0;flex-wrap:wrap}
+.admin-order{border-bottom:1px solid var(--line);padding:1rem 0}
+.admin-order h3{font-size:1rem}
+.admin-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.admin-checks{display:flex;gap:1rem;flex-wrap:wrap}
+.admin-checks label{display:flex;align-items:center;gap:.4rem}
+.admin-checks input{width:auto}
+.admin-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.75rem}
+.admin-photos img{width:100%;aspect-ratio:1;object-fit:contain;background:#ffffff;border:1px solid var(--line);border-radius:8px}
+.admin-status{background:var(--surface);border-inline-start:4px solid var(--brand);padding:.75rem}
+.admin-box label{font-weight:600}
+@media(max-width:760px){.admin-shell{display:block}
+.admin-side{gap:.5rem;padding:.8rem}
+.admin-side nav{display:flex;overflow:auto}
+.admin-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+.admin-fields{grid-template-columns:1fr}
+}
+.ravan-reviews .commerce-form{max-width:620px}
+html[data-theme=dark] .admin-shell{--admin-bg:#12130d;--admin-card:#1e2116;--admin-border:#565c43;--admin-text:#f8faf1;--admin-muted:#dfe5ce;--admin-accent:#b8cc80;--admin-shadow:0 8px 30px #00000055}
+html[data-theme=dark] .admin-side{background:linear-gradient(155deg,#3b4422,#1a1d10 60%,#0e0f0a)}
+html[data-theme=dark] .admin-kpis>div{background:linear-gradient(135deg,#384021,#1c1f15);border-color:#7f8963}
+html[data-theme=dark] .admin-kpis strong{color:#d7e3b4}
+.support-message .commerce-form{gap:1.1rem}
+.support-message .commerce-form label{font-size:.95rem;min-width:0;gap:.45rem}
+.admin-shell{--admin-bg:#f3f5ee;--admin-card:#fcfdfa;--admin-border:#dfe3d5;--admin-text:#2f3227;--admin-muted:#737866;--admin-accent:#80914f;--admin-sidebar:#2e3223;--admin-shadow:0 10px 28px #484f340c;background:var(--admin-bg);color:var(--admin-text);grid-template-columns:258px minmax(0,1fr)}
+.admin-side{position:sticky;inset-block-start:0;height:100vh;overflow-y:auto;background:linear-gradient(155deg,#424830,#292c1f 65%,#22251a);gap:.65rem;padding:1.4rem 1rem;scrollbar-width:thin;scrollbar-color:#6f765d transparent}
+.admin-brand{font-size:1.85rem;letter-spacing:-.04em;padding:1rem .65rem 1.4rem;border-bottom:1px solid #ffffff20}.admin-brand em{font-weight:400;color:#e0e9c6}.admin-brand small{letter-spacing:.09em;font-size:.7rem;text-transform:uppercase}
+.admin-side nav{display:grid;gap:.8rem}.admin-nav-group{display:grid;gap:.2rem}.admin-nav-group>small{font-size:.69rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#c0c5b2;padding:.6rem .75rem .2rem}.admin-side button,.admin-side>a:not(.admin-brand){text-align:start;font-size:.9rem;padding:.68rem .72rem;border-radius:10px;display:flex;align-items:center;gap:.6rem;transition:background .2s,transform .2s}.admin-side button[aria-current=page]{background:linear-gradient(115deg,#869659,#667146);box-shadow:0 5px 16px #00000033;color:white;font-weight:650}.admin-side button:hover{background:#ffffff15;transform:translateY(-1px)}.admin-nav-icon{width:1.55rem;font-size:1.12rem;text-align:center;color:#dde5c8}.admin-content{max-width:1600px;padding:clamp(1.25rem,3vw,3rem)}.admin-top{padding-block-end:1.2rem;border-bottom:1px solid var(--admin-border);margin-block-end:1.75rem}.admin-top h1{font-family:Georgia,serif;font-size:clamp(2rem,3vw,3rem);letter-spacing:-.035em;font-weight:500;color:var(--admin-text)}.admin-top small{color:var(--admin-muted);font-size:.78rem}.admin-top-controls{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}.admin-top-controls .language-switcher summary,.admin-top-controls .garden-theme-toggle{border:1px solid var(--admin-border);background:var(--admin-card);color:var(--admin-text);border-radius:12px;padding:.6rem;min-width:42px;min-height:42px}.admin-user{display:flex;align-items:center;gap:.5rem;font-size:.78rem;padding:.4rem .65rem;border:1px solid var(--admin-border);background:var(--admin-card);border-radius:12px}.admin-user b{display:grid;place-items:center;background:var(--admin-accent);color:white;border-radius:9px;width:33px;height:33px}.admin-user span{color:var(--admin-muted)}
+.admin-kpis>div,.admin-box{background:var(--admin-card);border:1px solid var(--admin-border);box-shadow:var(--admin-shadow);border-radius:19px;padding:1.35rem}.admin-kpis>div{position:relative;overflow:hidden;min-height:126px;display:flex;flex-direction:column;justify-content:space-between}.admin-kpis>div::after{content:'';position:absolute;width:100px;height:100px;background:radial-gradient(circle,#b5c29035,transparent 70%);inset-inline-end:-24px;inset-block-start:-24px;border-radius:50%}.admin-kpis small{font-size:.88rem;color:var(--admin-muted);font-weight:600}.admin-kpis strong{font:500 2.6rem Georgia,serif;color:var(--admin-accent)}.admin-box h2{font-size:1.25rem;letter-spacing:-.02em}.admin-box th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--admin-muted);background:var(--admin-bg)}.admin-box table{text-align:start}.admin-box td,.admin-box th,.admin-line,.admin-order{border-color:var(--admin-border)}.admin-shell input:not([type=checkbox]),.admin-shell textarea,.admin-shell select{width:100%;background:var(--admin-bg);border:1px solid var(--admin-border);color:var(--admin-text);border-radius:10px;padding:.7rem;font:inherit}.admin-toolbar>input{max-width:320px}.admin-box label{font-size:.88rem}.admin-box button:not(.button),.admin-line button,.admin-order button,.admin-photos button{background:var(--admin-bg);border:1px solid var(--admin-border);color:var(--admin-text);border-radius:9px;padding:.45rem .8rem;font-size:.8rem;transition:background .2s}.admin-box button:not(.button):hover{background:var(--admin-accent);color:#ffffff}.admin-box .button-primary,.admin-toolbar .button-primary{background:var(--admin-accent);color:white;border-radius:10px;border:none}.admin-box .button-outline{border-color:var(--admin-border);color:var(--admin-text);border-radius:10px}.admin-secondary{display:block;color:var(--admin-muted)}.admin-pill{background:var(--admin-bg);color:var(--admin-muted);font-size:.78rem;border-radius:99px;padding:.3rem .7rem}.admin-chart{height:190px;display:flex;align-items:flex-end;gap:4px;padding-block:1.2rem;border-bottom:1px solid var(--admin-border)}.admin-chart>div{flex:1;background:linear-gradient(0deg,var(--admin-accent),#cfd9b4);border-radius:5px 5px 0 0;position:relative;min-width:0}.admin-chart>div span{position:absolute;inset-block-start:-1.5rem;font-size:.65rem}.admin-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.admin-bar{margin:1rem 0}.admin-bar>div{display:flex;justify-content:space-between;gap:1rem;font-size:.85rem}.admin-bar-track{display:block;height:8px;background:var(--admin-bg);border-radius:20px;margin-top:.45rem;overflow:hidden}.admin-bar-track i{display:block;background:linear-gradient(90deg,#90a160,#cfd9b5);height:100%;border-radius:20px}.admin-cover-preview{width:120px;border-radius:12px}.admin-status{background:var(--admin-card);border-color:var(--admin-accent);border-radius:8px}.admin-shell[dir=rtl] .admin-top h1{font-family:var(--body);letter-spacing:0}.admin-shell[dir=rtl] .admin-box table{text-align:right}
+[data-theme=dark] .admin-shell{--admin-bg:#1b1620;--admin-card:#28212d;--admin-border:#493a4c;--admin-text:#f7f9f3;--admin-muted:#cbb7cc;--admin-accent:#9cab6f;--admin-shadow:0 8px 30px #08040b35}.admin-shell :focus-visible{outline-color:var(--admin-accent)}
+@media(max-width:850px){.admin-shell{display:block}.admin-side{height:auto;position:relative;overflow:visible;padding:1rem}.admin-brand{padding:.5rem}.admin-side nav{display:flex;overflow-x:auto;gap:.75rem;padding-block:.6rem}.admin-nav-group{display:flex;align-items:center;gap:.2rem;flex:none}.admin-nav-group>small{display:none}.admin-side nav button{white-space:nowrap}.admin-side>a:not(.admin-brand),.admin-side>button{display:inline-flex}.admin-top{align-items:flex-start}.admin-split{grid-template-columns:1fr}.admin-user span{display:none}}@media(max-width:520px){.admin-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.admin-kpis>div{padding:1rem;min-height:105px}.admin-kpis strong{font-size:2rem}.admin-top-controls{gap:.3rem}}
+
+.admin-customer-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.2rem}.admin-customer-top input{min-width:0;max-width:100%;padding:.7rem;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
+.admin-customer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}
+.admin-customer-card{display:grid;gap:1rem;border:1px solid var(--line);background:var(--paper);padding:1.2rem;border-radius:18px;min-width:0}
+.admin-customer-card header{display:flex;gap:.8rem;align-items:center}.admin-customer-card h3{margin:0;overflow-wrap:anywhere;font-size:1.1rem}.admin-customer-card small{color:var(--muted)}
+.admin-customer-avatar{width:44px;height:44px;flex:none;display:grid;place-items:center;background:var(--brand);color:#ffffff;border-radius:50%;font-size:1.1rem}
+.admin-contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:.6rem 0;min-width:0}.admin-contact-grid div{min-width:0;display:grid;gap:.25rem;overflow-wrap:anywhere}.admin-contact-grid small{color:var(--muted);font-size:.8rem}.admin-contact-grid strong,.admin-contact-grid a{font-size:1rem;overflow-wrap:anywhere}.admin-contact-address{grid-column:1/-1}
+.admin-whatsapp{display:inline-flex;gap:.45rem;align-items:center;justify-content:center;min-height:44px;background:#087947;color:#ffffff!important;border-radius:10px;text-decoration:none;font-weight:700;padding:.65rem .9rem;justify-self:start}.admin-whatsapp:hover{background:#06613a}
+.admin-phone-missing{font-size:.83rem;color:var(--muted)}@media(max-width:480px){.admin-contact-grid{grid-template-columns:1fr}.admin-whatsapp{width:100%}}
+.ravan-auth-page,.ravan-account-page{background:var(--paper);padding:clamp(1.8rem,5vw,5rem) 1.2rem;color:var(--ink);min-height:70vh}
+.ravan-auth-frame{display:grid;grid-template-columns:1.06fr 1fr;max-width:1160px;margin:auto;min-height:650px;border:1px solid color-mix(in srgb,var(--line) 50%,transparent);border-radius:32px;overflow:hidden;box-shadow:0 22px 65px #2a301a16;background:var(--surface);animation:ravan-enter .65s cubic-bezier(.22,.68,.17,1) backwards}
+.ravan-auth-art{position:relative;overflow:hidden;background:#323a1c;color:#f9fbf3;min-height:640px;isolation:isolate}
+.ravan-auth-hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 40%;animation:ravan-image 17s ease-in-out infinite alternate}
+.ravan-auth-gradient{position:absolute;inset:0;background:linear-gradient(180deg,#1d211091 0%,#1d211000 37%,#1b1f1090 66%,#1b1f10fa 100%)}
+.ravan-auth-brand{position:absolute;top:32px;inset-inline-start:34px;display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.17em;font-weight:800}
+.ravan-auth-brand img{width:46px;height:46px;object-fit:contain;background:#fbfcf8;border-radius:50%;padding:4px}
+.ravan-auth-art-copy{position:absolute;inset-inline:38px;bottom:42px;animation:ravan-enter 1s .18s backwards}
+.ravan-auth-art-copy p{font-size:15px;color:#e5ecd2;margin:0 0 .8rem}
+.ravan-auth-art-copy h2{font-size:clamp(2.7rem,5.4vw,5.5rem);line-height:1.02;color:#f9fbf3;font-family:var(--display);font-weight:400;margin:0 0 1.5rem;letter-spacing:-.04em}
+.ravan-auth-art-copy em{color:#c8d5a2;display:block}
+.ravan-auth-art-copy a{color:#f6f8ee;text-decoration:none;border-bottom:1px solid #c8d5a2;padding-bottom:4px;display:inline-block}
+.ravan-auth-form-side{display:flex;align-items:center;justify-content:center;padding:clamp(1.4rem,4vw,4rem)}
+.ravan-auth-inner{max-width:410px;width:100%;animation:ravan-enter .4s ease-out backwards}
+.ravan-auth-tabs{display:flex;justify-content:stretch;border:1px solid color-mix(in srgb,var(--line) 38%,transparent);background:color-mix(in srgb,var(--canvas) 24%,var(--surface));border-radius:999px;padding:5px;margin-bottom:2.1rem;gap:5px}
+.ravan-auth-tabs button{font:600 14px var(--body);flex:1;padding:12px 9px;border:0;background:transparent;color:var(--muted);border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+.ravan-auth-tabs button[aria-pressed=true]{background:var(--surface);color:var(--brand);box-shadow:0 2px 12px #333b1e14}
+.ravan-auth-inner h1{font:400 clamp(2.2rem,4vw,3.65rem)/1.05 var(--display);letter-spacing:-.04em;margin:0 0 .7rem;color:var(--ink)}
+.ravan-auth-intro{font-size:16px;color:var(--muted);line-height:1.55;margin:0 0 1.75rem}
+.ravan-account-form{display:grid;gap:1rem}
+.ravan-account-form label{display:grid;gap:8px;font-size:14px;font-weight:650}
+.ravan-account-form input{min-width:0;width:100%;padding:14px 15px;border:1px solid color-mix(in srgb,var(--line) 46%,transparent);border-radius:12px;outline:none;background:color-mix(in srgb,var(--paper) 88%,var(--canvas));color:var(--ink);font:inherit;min-height:50px;transition:border-color .2s,box-shadow .2s}
+.ravan-account-form input:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 14%,transparent)}
+.ravan-account-form input[readonly]{opacity:.7}
+.ravan-password-wrap{position:relative;display:block}.ravan-password-wrap input{padding-inline-end:75px}.ravan-password-wrap button{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);color:var(--brand);font:600 13px var(--body);background:none;border:0;cursor:pointer;padding:7px}
+.ravan-main-button{display:inline-flex;justify-content:center;align-items:center;min-height:49px;padding:13px 23px;border:1px solid transparent;text-decoration:none;border-radius:12px;background:linear-gradient(120deg,#6d7c40,#444f26);color:#fbfcf7!important;font:650 15px var(--body);cursor:pointer;transition:transform .22s,box-shadow .22s,filter .2s;text-align:center}
+.ravan-main-button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 22px #57633355;filter:brightness(1.08)}.ravan-main-button:disabled{opacity:.55;cursor:not-allowed}
+.ravan-text-link{border:0;background:transparent;color:var(--brand);font:600 14px var(--body);cursor:pointer;padding:5px 0;text-decoration:underline;text-underline-offset:4px}
+.ravan-forgot{justify-self:end;margin-top:-6px}.ravan-notice{font-size:14px;padding:13px;border-radius:10px;margin:0;line-height:1.5}.ravan-notice.is-error{background:#788a4617;border:1px solid #788a4655}.ravan-notice.is-success{background:#397e4e18;border:1px solid #397e4e55}
+.ravan-auth-footer{color:var(--muted);font-size:14px;margin-top:1.6rem}.ravan-auth-footer a{color:var(--brand);font-weight:600}
+.ravan-account-shell{max-width:1200px;margin:auto}
+.ravan-account-hero{position:relative;overflow:hidden;display:flex;gap:1.5rem;align-items:center;background:radial-gradient(ellipse at 85% 15%,#839258,#4b562d 58%,#2f361d);color:#f9fbf3;padding:clamp(1.5rem,4vw,3rem);border-radius:25px;margin-bottom:1.5rem;animation:ravan-enter .6s backwards}
+.ravan-avatar{flex-shrink:0;background:#f9fbf322;border:1px solid #d6e0b882;color:#e3ebcb;display:grid;place-items:center;width:80px;height:80px;border-radius:50%;font:400 2.4rem var(--display)}
+.ravan-account-hero h1{font:400 clamp(2rem,4vw,3.7rem)/1.12 var(--display);color:#f9fbf3;margin:.25rem 0;overflow-wrap:anywhere}
+.ravan-account-hero h1 em{color:#c8d5a2}.ravan-account-hero p{margin:0;font-size:14px;color:#e3e9d1}.ravan-account-hero span{font-size:14px;overflow-wrap:anywhere}
+.ravan-admin-link{margin-inline-start:auto;white-space:nowrap;color:#f9fbf3!important;border:1px solid #d9e0c488;border-radius:10px;text-decoration:none;padding:12px 17px;font-weight:650;font-size:14px}
+.ravan-account-layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.6rem;align-items:start}
+.ravan-account-nav{border-radius:18px;border:1px solid color-mix(in srgb,var(--line) 35%,transparent);background:var(--surface);padding:12px;position:sticky;top:15px;animation:ravan-enter .6s .06s backwards}
+.ravan-account-nav nav{display:grid;gap:5px}.ravan-account-nav a,.ravan-account-nav button{display:flex;gap:12px;align-items:center;text-align:start;padding:13px 12px;border:0;background:none;color:var(--muted);border-radius:10px;font:600 14px var(--body);text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.ravan-account-nav span{font-size:19px;display:inline-grid;width:25px;place-items:center}.ravan-account-nav .is-current,.ravan-account-nav button:hover,.ravan-account-nav a:hover{background:color-mix(in srgb,var(--brand) 9%,var(--surface));color:var(--brand)}
+.ravan-account-content{min-width:0;animation:ravan-enter .38s backwards}.ravan-account-content h2{font:400 2.25rem var(--display);margin:.15rem 0 1.1rem;color:var(--ink)}
+.ravan-account-content h3{font:400 1.45rem var(--display);margin:0 0 .65rem;color:var(--ink)}
+.ravan-account-card{border:1px solid color-mix(in srgb,var(--line) 37%,transparent);border-radius:18px;background:var(--surface);padding:clamp(1.2rem,3vw,1.8rem);margin-bottom:1rem;min-width:0}
+.ravan-account-card p{line-height:1.6;color:var(--muted);margin:.45rem 0 1rem}
+.ravan-account-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:1rem}.ravan-account-stats button{background:var(--surface);color:var(--ink);border:1px solid color-mix(in srgb,var(--line) 37%,transparent);border-radius:16px;padding:1.3rem;text-align:start;cursor:pointer;transition:transform .2s,border .2s}.ravan-account-stats button:hover{transform:translateY(-3px);border-color:var(--brand)}
+.ravan-account-stats strong{font:400 2.2rem var(--display);color:var(--brand);display:block}.ravan-account-stats span{font-size:14px;color:var(--muted)}
+.ravan-recent{display:grid;grid-template-columns:1.3fr 1fr;gap:1rem;align-items:center}.ravan-recent img{width:100%;height:175px;object-fit:cover;border-radius:12px}
+.ravan-address-grid,.ravan-wish-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.ravan-address h3{margin-top:.5rem}.ravan-address div{display:flex;gap:1.2rem}.ravan-address-form{margin-top:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}.ravan-address-form label:nth-child(3),.ravan-form-actions{grid-column:1/-1}.ravan-form-actions{display:flex;align-items:center;gap:1.25rem}
+.ravan-order-card div{display:flex;justify-content:space-between;gap:1rem;align-items:center}.ravan-order-card div span{background:color-mix(in srgb,var(--brand) 12%,var(--surface));padding:6px 10px;border-radius:99px;font-size:13px;color:var(--brand)}
+.ravan-wish-grid img{width:100%;height:180px;object-fit:contain;background:#ffffff;border-radius:10px;margin-bottom:.7rem}.ravan-wish-grid a{color:var(--ink);text-decoration:none}.ravan-wish-grid button{margin:4px;}
+@keyframes ravan-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}@keyframes ravan-image{from{transform:scale(1.015)}to{transform:scale(1.09)}}
+@media(max-width:820px){.ravan-auth-frame{grid-template-columns:1fr;max-width:550px;min-height:0}.ravan-auth-art{min-height:280px}.ravan-auth-brand{top:18px;inset-inline-start:22px}.ravan-auth-art-copy{inset-inline:24px;bottom:24px}.ravan-auth-art-copy h2{font-size:2.6rem;margin-bottom:.7rem}.ravan-auth-art-copy p{font-size:13px}.ravan-auth-form-side{padding:1.7rem}.ravan-account-layout{grid-template-columns:1fr}.ravan-account-nav{position:static;overflow:auto}.ravan-account-nav nav{display:flex;white-space:nowrap}.ravan-account-nav a,.ravan-account-nav button{flex-shrink:0}.ravan-account-hero{flex-wrap:wrap}.ravan-admin-link{margin-inline-start:0}.ravan-avatar{width:60px;height:60px;font-size:1.8rem}}
+@media(max-width:520px){.ravan-auth-page,.ravan-account-page{padding:1rem .8rem}.ravan-auth-frame{border-radius:22px}.ravan-auth-art{min-height:230px}.ravan-auth-form-side{padding:1.4rem 1rem}.ravan-account-stats{gap:.5rem}.ravan-account-stats button{padding:12px 8px}.ravan-account-stats strong{font-size:1.8rem}.ravan-account-stats span{font-size:12px}.ravan-recent,.ravan-address-grid,.ravan-address-form,.ravan-wish-grid{grid-template-columns:1fr}.ravan-account-hero{gap:.7rem}.ravan-account-hero h1{font-size:1.9rem}}
+@media(prefers-reduced-motion:reduce){.ravan-auth-frame,.ravan-auth-hero,.ravan-auth-inner,.ravan-auth-art-copy,.ravan-account-hero,.ravan-account-nav,.ravan-account-content{animation:none!important}.ravan-account-stats button,.ravan-main-button{transition:none}}
+/* Preserve gold emphasis on the dark campaign panel in every language. */
+html:is([lang="ar"],[lang="ml"]) .ravan-auth-art-copy h2 em,html:is([lang="ar"],[lang="ml"]) .ravan-account-hero h1 em{color:#c8d5a2}
+
+.ravan-account-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ravan-account-form select{min-height:50px;width:100%;min-width:0;border:1px solid color-mix(in srgb,var(--line) 46%,transparent);border-radius:12px;background:var(--paper);color:var(--ink);padding:12px;font:inherit}
+.loyalty-account{display:grid;gap:1rem}
+.loyalty-balance{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;padding:clamp(1.2rem,4vw,2.4rem);border-radius:20px;background:linear-gradient(125deg,#55632f,#80934b 58%,#a5b578);color:#f8faf2;box-shadow:0 12px 30px #5664302b}
+.loyalty-balance p{margin:0;font-size:.95rem;color:inherit}.loyalty-balance strong{display:block;font:500 clamp(2.9rem,6vw,4.8rem)/1.1 var(--display)}.loyalty-balance span{display:block;margin:.2rem 0 .7rem}
+.loyalty-coin{display:grid;place-items:center;width:78px;height:78px;border-radius:50%;background:linear-gradient(145deg,#fff0b8,#8ea44f);color:#525f2d;font-size:2.6rem;border:4px double #fff4cb;box-shadow:0 5px 15px #343c1e55;flex:none}
+.loyalty-shop{margin-inline-start:auto;color:#4b5430;background:#f4f7ea;text-decoration:none;padding:.85rem 1.15rem;border-radius:10px;font-weight:700;text-align:center}
+.loyalty-how{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.loyalty-how h3,.loyalty-how>p{grid-column:1/-1}.loyalty-how>div{padding:1rem;border:1px solid var(--line);border-radius:12px}.loyalty-how strong{font-size:1.8rem;color:var(--brand)}.loyalty-how p{margin:.3rem 0 0}
+.loyalty-activity{list-style:none;margin:0;padding:0}.loyalty-activity li{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}.loyalty-activity small{display:block;color:var(--muted)}.loyalty-activity b{font-size:1.2rem}.loyalty-activity .credit{color:#258554}.loyalty-activity .debit{color:var(--brand)}
+@media(max-width:700px){.ravan-account-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.loyalty-how{grid-template-columns:1fr}.loyalty-shop{width:100%;margin:0}.loyalty-coin{width:58px;height:58px;font-size:1.8rem}}
+.admin-shell .button,.admin-shell button{cursor:pointer;font-family:inherit}
+.admin-shell .button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:.55rem 1.1rem;border:1px solid var(--admin-border);width:auto}
+.admin-side button,.admin-side>a{background:transparent;border:0;color:#fff;cursor:pointer;width:100%;justify-content:flex-start}
+.admin-shell .commerce-form label{display:grid;gap:.4rem;margin:.7rem 0}.admin-shell .admin-checks label{display:flex}
+.admin-shell .admin-theme{border:1px solid var(--admin-border);background:var(--admin-card);color:var(--admin-text);border-radius:12px;width:42px;height:42px}
+.admin-shell .admin-user span{display:inline}
+@media(max-width:850px){.admin-side button,.admin-side>a{width:auto}.admin-shell .admin-user span{display:none}.admin-shell .admin-fields{grid-template-columns:1fr}}
+.admin-banner{display:block;max-width:100%;max-height:320px;object-fit:contain;border-radius:12px;margin-bottom:1rem}
+/* Storefront palette and type */
+.admin-shell,.ravan-auth-page,.ravan-account-page{--paper:#f1e9de;--surface:#faf5eb;--ink:#383629;--muted:#6d6758;--line:#ddd4c5;--brand:#68684e;--canvas:#e9e0d3;--display:var(--font-display,Italiana,Georgia,serif);--body:var(--font-body,"DM Sans",system-ui,sans-serif)}
+.admin-shell{--admin-bg:#f1e9de;--admin-card:#faf5eb;--admin-border:#ddd4c5;--admin-text:#383629;--admin-muted:#6d6758;--admin-accent:#68684e;background:var(--admin-bg);font-family:var(--body)}
+[data-theme=dark] .admin-shell{--admin-bg:#1f241c;--admin-card:#2a3025;--admin-border:#454d3c;--admin-text:#f1e9de;--admin-muted:#c3bfae;--admin-accent:#8a8a68}
+.admin-shell .admin-side{background:#303b2b}
+.admin-shell .admin-side button[aria-current=page]{background:#68684e;color:#faf5eb}
+.admin-shell .admin-side button:hover:not([aria-current]){background:#46513a}
+.admin-shell .admin-nav-group>small,.admin-shell .admin-nav-icon,.admin-shell .admin-brand em{color:#d7dda9}
+.admin-shell .admin-top h1,.admin-shell .admin-kpis strong,.admin-shell .admin-box h2,.admin-shell .admin-brand{font-family:var(--display);font-weight:400}
+.admin-shell .admin-top h1,.admin-shell .admin-box h2{color:var(--admin-text)}
+.admin-shell .admin-kpis>div::after{background:radial-gradient(circle,#d7dda966,transparent 70%)}
+.admin-shell .button-primary,.admin-shell .admin-user b{background:var(--admin-accent);color:#faf5eb}
+.admin-shell .admin-bar-track i,.admin-shell .admin-chart>div{background:var(--admin-accent)}
+.ravan-account-hero{background:#303b2b}
+.ravan-main-button{background:#68684e}
+.admin-slide{display:grid;grid-template-columns:3fr 1fr;gap:12px;align-items:end}.admin-slide figure{margin:0;min-width:0}.admin-slide img{width:100%;max-height:200px}
